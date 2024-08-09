@@ -1,4 +1,4 @@
-## This section provides detailed instructions for setting up Substream on your server.
+This section provides detailed instructions for setting up Substream on your server.
 
 ### Install Required Packages
 Substream is intended to be simple to deploy, using only one script to configure your environment. This section will walk you through the stages that the script automates, so you can understand whatS happening under the hood. While you only need to run the script, this description will help you understand the setup process.
