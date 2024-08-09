@@ -1,6 +1,6 @@
 Substream is a self-hosted service that creates and manages temporary subdomains on a server when a user enters in using SSH. It's intended to provide similar functionality to services such as Serveo, but with the extra benefit of being completely managed by you, the host. Let's get into the technical intricacies of how Substream works, with a focus on reverse port forwarding and the mechanisms that enable it.
 
-## Understanding Reverse Port Forwarding.
+# Understanding Reverse Port Forwarding.
 Substream leverages the power of SSH (Secure Shell) to perform reverse port forwarding. This technique allows you to make a service running on a local machine accessible via a public URL. When you log into Substream via SSH, a temporary subdomain is created and mapped to your local service. This subdomain is managed by a proxy and is automatically cleaned up when your session ends.
 
 Step-by-Step Breakdown
